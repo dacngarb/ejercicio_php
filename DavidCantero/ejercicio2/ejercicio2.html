@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <form class="border 50 rounded-3 border-warning p-4 shadow-lg bg-info pb-5" method="get" action="ejercicio2.php">
+        <div class="mb-4">
+            <label for="n1" class="form-label fw-bold">
+                Introduce un texto
+            </label>
+
+            <input type="text" step="any" class="form-control form-control-lg" id="n1" name="n1"
+                placeholder="Introduce el texto" required>
+        </div>
+
+        <div class="mb-4">
+            <label for="n1" class="form-label fw-bold">
+                Primer número
+            </label>
+
+            <input type="number" step="any" class="form-control form-control-lg" id="n1" name="n1"
+                placeholder="Introduce el número" required max="20" min="1">
+        </div>
+        <div class="mb-4">
+            <label for="op" class="form-label fw-bold">
+                Operación
+            </label>
+
+            <select class="form-select form-select-lg" id="op" name="op" required>
+
+                <option value="" selected disabled>
+                    Elige una operación
+                </option>
+
+                <option value="0">Selecciona una operación</option>
+                <option value="1">Calcular la suma de los \(N\) primeros números pares</option>
+                <option value="2"> Calcular la potencia \(2^{N}\) de forma recursiva</option>
+                <option value="3"> Comprobar si \(N\) es un número primo.</option>
+            </select>
+        </div>
+        <div class="d-grid">
+            <button type="submit" class="btn btn-primary">
+                Calcular
+            </button>
+        </div>
+    </form>
+
+</body>
+
+</html>
